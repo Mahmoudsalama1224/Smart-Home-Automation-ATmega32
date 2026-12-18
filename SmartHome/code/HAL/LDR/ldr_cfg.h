@@ -1,0 +1,8 @@
+#ifndef LDR_CFG_H_
+#define LDR_CFG_H_
+
+#define LDR_SENSOR_CHANNEL_ID 0
+#define LDR_SENSOR_MAX_VOLT_MV 2560UL
+#define LDR_SENSOR_MAX_LIGHT_INTENSITY 100UL
+
+#endif
